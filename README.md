@@ -19,4 +19,6 @@ javac PrimeSieve.java
 java PrimeSieve
 ```
 
+Output: `There are 664579 primes below 10000000.`, followed by the list of primes.
+
 Written independently, December 2025.
