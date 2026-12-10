@@ -14,7 +14,9 @@ The sieve shares work across all numbers and runs in O(n log log n) time,
 so it handles every number below 10 million at once.
 
 ## Run
+```
 javac PrimeSieve.java
 java PrimeSieve
+```
 
 Written independently, December 2025.
