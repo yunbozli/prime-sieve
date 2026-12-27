@@ -18,11 +18,24 @@ Whilst trial division checks each number individually (taking around O(√n) tim
 
 ## Compile and run
 
+### Sieve
+
 ```
 javac PrimeSieve.java
 java PrimeSieve
 ```
 
 Produces: `There are 664579 primes below 10000000.` Then lists all the primes.
+
+### Single number
+
+```
+javac Prime.java
+java Prime
+```
+
+Prints `Is 9999991 prime? true`.
+
+To test another number, alter the value of `n` in the `main` method.
 
 (December 2025)
