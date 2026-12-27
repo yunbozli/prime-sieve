@@ -1,24 +1,28 @@
-# Prime Sieve (Java)
+# Prime Sieve
 
-Finds all primes below 10,000,000 using the Sieve of Eratosthenes.
+Identifies all primes less than 10,000,000 using the Sieve of Eratosthenes algorithm.
 
 ## Files
-- `PrimeSieve.java`: marks composites in a `boolean[]` by crossing out multiples
-  of each prime p starting at p², stopping once p² exceeds the limit, then
-  collects the primes into an `ArrayList<Integer>`.
-- `Prime.java`: tests a single number by trial division up to √n, for comparison.
 
-## Why a sieve
-Trial division tests each number separately, costing about O(√n) per number.
-The sieve shares work across all numbers and runs in O(n log log n) time,
-so it handles every number below 10 million at once.
+### `PrimeSieve.java`
 
-## Run
+Uses a boolean array to identify composite numbers. For each prime p, it crosses out all multiples of p from p² onwards, and halts when p² is larger than the upper bound. Primes are then gathered into an `ArrayList`.
+
+### `Prime.java`
+
+Checks whether a given number can be divided by any number from 2 up to its square root, for comparison.
+
+## Why use a sieve
+
+Whilst trial division checks each number individually (taking around O(√n) time for each), a sieve co-ordinates the checking for all numbers and works in O(n log log n) time. As such, it processes all numbers less than 10 million at once.
+
+## Compile and run
+
 ```
 javac PrimeSieve.java
 java PrimeSieve
 ```
 
-Output: `There are 664579 primes below 10000000.`, followed by the list of primes.
+Produces: `There are 664579 primes below 10000000.` Then lists all the primes.
 
-Written independently, December 2025.
+(December 2025)
